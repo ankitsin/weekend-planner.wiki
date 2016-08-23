@@ -9,19 +9,19 @@ Maven
 MySql
 
 ### Installation and Running
---This application is packaged as a war.
---Make changes in hibernate.xml (specify your entity folder) and application.properties(change database name,  ----MySQL username and password)
---First, clone the repo.git clone https://github.com/ankitsin/weekend-planner.git
---Create the database schema in local. Please download the sql file and import it into your database. [Link](https://drive.google.com/file/d/0B8mDgmNLi0iDVlptZ1poMzRyNkU/view?usp=sharing)
---To create a JAR 
-    mvn clean generate-sources package
---To start application
+1.This application is packaged as a war.
+2.Make changes in hibernate.xml (specify your entity folder) and application.properties(change database name,  -3.MySQL username and password)
+4.First, clone the repo.git clone https://github.com/ankitsin/weekend-planner.git
+5.Create the database schema in local. Please download the sql file and import it into your database. [Link](https://drive.google.com/file/d/0B8mDgmNLi0iDVlptZ1poMzRyNkU/view?usp=sharing)
+6.To create a JAR 
+        mvn clean generate-sources package
+7.To start application
 
---Using jar 
-    java -jar target/car-pool-0.0.1-SNAPSHOT.jar
+Using jar 
+        java -jar target/car-pool-0.0.1-SNAPSHOT.jar
 
---Without 
-    jar mvn spring-boot:run
+Without 
+        jar mvn spring-boot:run
 
 ### Schema Design
 [My Schema Design]
