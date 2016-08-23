@@ -3,6 +3,29 @@ Welcome to the weekend-planner wiki!
 ###Amazon EC2 running instance url:
 <http://52.27.31.124/wp/>
 
+### Dependency Required
+Java Version: 1.8.0
+Maven
+MySql
+
+### Installation and Running
+This application is packaged as a war.
+Make changes in hibernate.xml (specify your entity folder) and application.properties(change database name,  MySQL username and password)
+First, clone the repo.git clone https://github.com/ankitsin/weekend-planner.git
+Create the database schema in local. Please download the sql file and import it into your database. [Link](https://drive.google.com/file/d/0B8mDgmNLi0iDVlptZ1poMzRyNkU/view?usp=sharing)
+To create a JAR 
+    mvn clean generate-sources package
+To start application
+
+Using jar 
+    java -jar target/car-pool-0.0.1-SNAPSHOT.jar
+
+Without 
+    jar mvn spring-boot:run
+
 ### Schema Design
 [My Schema Design]
 (https://s16.postimg.org/kxivb7n5h/Screen_Shot_2016_08_23_at_9_08_01_AM.png)
+
+### Apiary Documentation Link
+Here the Apiary documnetation of the API. [Link](http://docs.weekendplanner.apiary.io/)
