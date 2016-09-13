@@ -1,7 +1,7 @@
 Welcome to the weekend-planner wiki!
 
 ###Amazon EC2 running instance url:
-<http://ec2-52-27-31-124.us-west-2.compute.amazonaws.com/wp/>
+<http://singhankit.me/wp/>
 
 ### Dependency Required
 Java Version: 1.8.0
